@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Krithi — Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Krithi</a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="menuBtn" class="menu-btn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hi, I’m <span class="accent">Krithi S Kulal</span></h1>
+          <p class="lead">Second-year Computer and Communication Engineering student — learning web development and building small projects.</p>
+          <div class="hero-ctas">
+            <a class="btn" href="about.html">About me</a>
+            <a class="btn btn-ghost" href="#projects">Projects</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="images/avatar.png" alt="profile" />
+          <ul class="quick-stats">
+            <li><strong>Year</strong><span> 2nd</span></li>
+            <li><strong>Focus</strong><span> Web Dev</span></li>
+            <li><strong>Location</strong><span> India</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects container">
+<h2 class="section-title">Projects & Experiments</h2>
+<p class="section-sub">Some of my academic and practical learning work.</p>
+
+
+<div class="grid">
+<article class="card">
+
+<h3>Hackathon Participation (2025)</h3>
+<p>Worked in a team of 4 to develop a prototype solution for On-Device Agentic System for Intelligent Battery Optimization. Gained experience in problem-solving, teamwork, and building under time constraints.</p>
+</article>
+
+
+<article class="card">
+
+<h3>To-Do List Web App (2025)</h3>
+<p>Built a simple To-Do List application using Flask (Python) as backend and HTML/CSS for frontend.</p>
+</article>
+
+
+<article class="card">
+
+<h3>Academic Practice Projects</h3>
+<p>Implemented data structures (linked lists, stacks, queues, polynomial operations) in C. Wrote small Python programs for sorting, recursion, and basic data visualization.</p>
+</article>
+</div>
+</section>
+    <!-- Skills -->
+    <section class="skills container">
+      <h2 class="section-title">Skills & Tools</h2>
+      <div class="skills-list">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git & GitHub</span>
+        <span>Python</span><span>Data Structures</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Krithi — Student Portfolio</p>
+      <div class="socials">
+        <a href="https://github.com/skulalkrithi" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/krithi-s-kulal-471629366/" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button id="modalClose" class="modal-close" aria-label="Close">✕</button>
+      <img id="modalImg" src="" alt="">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="modal-actions">
+        <a id="modalView" class="btn" href="#">Open Project</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
